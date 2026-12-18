@@ -3,7 +3,7 @@ CGAI-Det: Context-guided alignment and gated injection for weakly aligned visibl
 
 ## Network Architecture
 
-![Network Architecture](overvier.png)
+![Network Architecture](https://raw.githubusercontent.com/Mao0364/CGAI-Det/main/overvier.png)
 
 We will open-source our code after the paper is published.
 
